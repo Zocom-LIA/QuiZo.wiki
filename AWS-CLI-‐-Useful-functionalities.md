@@ -298,7 +298,26 @@ $ aws dynamodb scan \
 ``` console
 $ aws dynamodb batch-write-item --request-items file://batch.json
 ```
-
+### Delete Table
+``` console
+$ aws dynamodb delete-table --table-name my-table
+{
+    "TableDescription": {
+        "TableName": "my-table",
+        "TableStatus": "DELETING",
+        "ProvisionedThroughput": {
+            "NumberOfDecreasesToday": 0,
+            "ReadCapacityUnits": 5,
+            "WriteCapacityUnits": 5
+        },
+        "TableSizeBytes": 0,
+        "ItemCount": 0,
+        "TableArn": "arn:aws:dynamodb:eu-north-1:600627324265:table/my-table",
+        "TableId": "3cd6b8a7-7ecd-4e45-9766-799cc3a93dc1",
+        "DeletionProtectionEnabled": false
+    }
+}
+```
 
 ## S3 Bucket
 
