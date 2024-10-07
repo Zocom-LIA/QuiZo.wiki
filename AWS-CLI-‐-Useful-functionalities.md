@@ -55,6 +55,8 @@ The credentials and config file are updated when you run the command aws configu
 
 ### Api List
 
+Querying uses [JMESPath syntax](https://jmespath.org/) to create expressions for filtering your output. To learn JMESPath syntax, see [Tutorial](https://jmespath.org/tutorial.html) on the JMESPath website.
+
 ```console
 $ aws apigateway get-rest-apis --query items[*].[name,id]
 [
