@@ -185,6 +185,8 @@ image_repositories = []
 
 ### list resources in our stack
 
+We need to first list the resources in our stack, in order to get the name (`Physical ID`) of our lambda function
+
 ```console
 $ sam list resources --stack-name minimal-sam-function
 
@@ -199,6 +201,8 @@ MyFunctionUrlPublicPermissions  minimal-sam-function-MyFunctionUrlPublicPermissi
 
 ```
 ### Get the url
+
+We use aws `lambda get-function-url-config` in order to get get the url from the `Physical ID` of our lambda function
 
 ```console
 $ aws lambda get-function-url-config --function-name minimal-sam-function-MyFunction-JymgQB9ff0S8
